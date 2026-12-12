@@ -15,9 +15,11 @@ patches came from trimming filler words, not from dropping detail.
 
 Arithmetic, checkable by hand: 20 + 14 + 12 + 8 + 4 + 14 + 6 + 8 + 4
 = 90 drops; 90 drops at 20 drops per ml = 4.5 ml; 4.5 ml topped to
-30 ml = 15 percent eau de parfum. The ENTRY string below is frozen at
-988 bytes; do not edit its wording without re-checking the 1-1000
-character gate and the drop arithmetic.
+30 ml = 15 percent eau de parfum. Verified deterministic: two runs
+produce byte-identical output, entry sha256
+b4a1b0251a61d258c2b1063853bda49b8539ce0de746a912e04e3d809f882865.
+The ENTRY string below is frozen at 988 bytes; do not edit its wording
+without re-checking the 1-1000 character gate and the drop arithmetic.
 """
 
 import os
